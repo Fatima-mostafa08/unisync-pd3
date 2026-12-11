@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UniSync - Schedule</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="phone">
+    <div class="status-bar"><span>9:41</span><span class="status-icons">▮ ▴ ▰</span></div>
+    <main class="screen">
+        <div class="top-row">
+            <div><span class="logo-mark">◆</span><b>UniSync</b></div>
+            <button class="icon-button" onclick="openModal('notificationModal')">♧</button>
+        </div>
+        <h1>My Schedule</h1>
+        <p class="subtitle">Stay on track with your classes<br>and important dates!</p>
+
+        <div class="segment">
+            <button id="weekButton" class="active" onclick="showSchedule('week')">Week</button>
+            <button id="monthButton" onclick="showSchedule('month')">Month</button>
+        </div>
+
+        <section id="weekView">
+            <div class="day-row">
+                <button class="day">Mon<strong>21</strong></button>
+                <button class="day">Tue<strong>22</strong></button>
+                <button class="day selected">Wed<strong>23</strong></button>
+                <button class="day">Thu<strong>24</strong></button>
+                <button class="day">Fri<strong>25</strong></button>
+                <button class="day">Sat<strong>26</strong></button>
+            </div>
+            <div class="class-card">
+                <div class="class-symbol">▣</div>
+                <div class="class-info"><strong>Computer Science</strong>9:00 - 11:00 AM<br>Building A, Room 101</div>
+                <span class="arrow">›</span>
+            </div>
+            <div class="class-card">
+                <div class="class-symbol">⚗</div>
+                <div class="class-info"><strong>Data Structures</strong>12:00 - 3:00 PM<br>Building B, Room 205</div>
+                <span class="arrow">›</span>
+            </div>
+            <div class="class-card">
+                <div class="class-symbol">♧</div>
+                <div class="class-info"><strong>Mathematics</strong>4:00 - 5:30 PM<br>Building C, Room 312</div>
+                <span class="arrow">›</span>
+            </div>
+        </section>
+
+        <section id="monthView" style="display:none;">
+            <div class="month-box">
+                <div class="month-head"><button onclick="alert('Previous month')">‹</button>November 2026<button onclick="alert('Next month')">›</button></div>
+                <div class="calendar-grid">
+                    <span class="weekday">Sun</span><span class="weekday">Mon</span><span class="weekday">Tue</span><span class="weekday">Wed</span><span class="weekday">Thu</span><span class="weekday">Fri</span><span class="weekday">Sat</span>
+                    <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span>
+                    <span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span>
+                    <span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span><span>21</span>
+                    <span>22</span><span>23</span><span>24</span><span>25</span><span>26</span><span>27</span><span>28</span>
+                    <span>29</span><span>30</span>
+                </div>
+            </div>
+        </section>
+
+        <div class="card lilac" style="padding:11px;">
+            <b style="font-size:12px;">▣ Upcoming Exams</b>
+            <span class="small" style="float:right;">View All →</span>
+            <p style="font-size:11px;margin-top:8px;">Calculus <span class="pill" style="float:right;">7 days left</span></p>
+            <p class="small muted">▢ April 30, 2025</p>
+        </div>
+    </main>
+
+<nav class="bottom-nav">
+    <a class="nav-link " href="timer.html"><span class="nav-icon">◷</span>Timer</a>
+    <a class="nav-link " href="checklist.html"><span class="nav-icon">☷</span>Checklist</a>
+    <a class="nav-link " href="home.html"><span class="nav-icon">⌂</span>Home</a>
+    <a class="nav-link active" href="schedule.html"><span class="nav-icon">▦</span>Schedule</a>
+    <a class="nav-link " href="profile.html"><span class="nav-icon">♙</span>Profile</a>
+</nav>
+
+<div class="modal-shade" id="notificationModal" onclick="if(event.target===this) closeModal('notificationModal')">
+    <div class="modal">
+        <button class="close-modal" onclick="closeModal('notificationModal')">×</button>
+        <h2>♧ Notifications</h2>
+        <div class="modal-inner">
+            <b>Assignment Reminder</b>
+            <p class="small">Your Database Project is due soon!</p>
+        </div>
+        <div class="modal-inner">
+            <b>University Announcement</b>
+            <p class="small">Check your upcoming classes and events.</p>
+        </div>
+    </div>
+</div>
+
+</div>
+<script src="app.js"></script>
+</body>
+</html>
