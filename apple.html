@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UniSync - Apple</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="phone login-screen">
+    <div class="login-card">
+        <button class="back-button" onclick="backToLogin()">←</button>
+        <div class="graduation">🎓</div>
+        <h1>UniSync</h1>
+        <h2 style="color:#17121f;font-size:22px;margin:14px;">Apple</h2>
+        <form onsubmit="loginUser(event)">
+            <input type="email" placeholder="Apple ID" required>
+            <input type="password" placeholder="Password" required>
+            <button class="primary" type="submit">Continue</button>
+        </form>
+    </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

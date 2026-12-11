@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UniSync - Login</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="phone login-screen">
+    <div class="status-bar" style="position:absolute;top:0;left:0;right:0;">
+        <span>9:41</span><span class="status-icons">▮ ▴ ▰</span>
+    </div>
+    <div class="login-card">
+        <div class="graduation">🎓</div>
+        <h1>UniSync</h1>
+        <p class="welcome">Welcome Back!</p>
+        <p class="subtitle">Log in to continue</p>
+
+        <form onsubmit="loginUser(event)">
+            <input type="email" placeholder="✉  Email Address" required>
+            <input type="password" placeholder="♙  Password" required>
+            <button class="primary" type="submit">Log In</button>
+        </form>
+
+        <p class="login-links">
+            <a href="#" onclick="alert('Password reset demo')">Forgot Password?</a>
+        </p>
+        <p class="small muted">──────────── OR ────────────</p>
+
+        <button class="social" onclick="showLoginType('google')">G　 Continue with Google</button>
+        <button class="social" onclick="showLoginType('apple')">●　 Continue with Apple</button>
+
+        <p class="login-links">Don't have an account? <a href="#" onclick="alert('Sign up demo')">Sign up!</a></p>
+    </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
