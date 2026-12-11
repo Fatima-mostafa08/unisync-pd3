@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UniSync - Assignment Checklist</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="phone">
+    <div class="status-bar"><span>9:41</span><span class="status-icons">▮ ▴ ▰</span></div>
+    <main class="screen">
+        <div class="top-row">
+            <h2 style="color:#17121f;margin:0;">Assignment Checklist</h2>
+            <button class="icon-button" onclick="openModal('notificationModal')">♧</button>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin:13px 0 18px;">
+            <button class="pill" onclick="alert('Manual settings')">Manual Setting ⚙</button>
+            <button class="pill" onclick="alert('Past assignments')">Check Past Assignments</button>
+        </div>
+
+        <div class="task-detail open" id="assignment1">
+            <div class="task-class">CPS Class</div>
+            <b>1. Central Idea Submission</b>
+            <p>5 hrs left</p>
+            <p>Deadline: This Sunday - 9:00 am</p>
+            <p>Urgency: ★★★★★</p>
+            <div class="task-actions">
+                <button class="more" onclick="alert('Central Idea Submission details')">More Info</button>
+                <button class="done" onclick="markCompleted(this)">Completed</button>
+            </div>
+            <div class="task-chevron">▲</div>
+        </div>
+
+        <button class="task-top" onclick="toggleAssignment('assignment2')">
+            <span><strong>2. Figma Wireframes</strong><small>12 hrs 40 mins left</small></span><b>▼</b>
+        </button>
+        <div class="task-detail" id="assignment2">
+            <div class="task-class">ICA Class</div>
+            <b>2. Figma Wireframes</b>
+            <p>Deadline: This Monday - 9:00 am</p><p>Urgency: ★★★★</p>
+            <div class="task-actions">
+                <button class="more" onclick="alert('Figma Wireframes details')">More Info</button>
+                <button class="done" onclick="markCompleted(this)">Completed</button>
+            </div>
+            <div class="task-chevron">▲</div>
+        </div>
+
+        <button class="task-top" onclick="toggleAssignment('assignment3')">
+            <span><strong>3. UIUX Design Page</strong><small>36 hrs 40 mins left</small></span><b>▼</b>
+        </button>
+        <div class="task-detail" id="assignment3">
+            <div class="task-class">Design Class</div>
+            <b>3. UIUX Design Page</b>
+            <p>Deadline: This Tuesday - 9:00 am</p><p>Urgency: ★★★</p>
+            <div class="task-actions">
+                <button class="more" onclick="alert('UIUX Design Page details')">More Info</button>
+                <button class="done" onclick="markCompleted(this)">Completed</button>
+            </div>
+            <div class="task-chevron">▲</div>
+        </div>
+
+        <button class="task-top" onclick="toggleAssignment('assignment4')">
+            <span><strong>4. Power BI Accounting</strong><small>3 days 5 hrs left</small></span><b>▼</b>
+        </button>
+        <div class="task-detail" id="assignment4">
+            <div class="task-class">Accounting Class</div>
+            <b>4. Power BI Submission</b>
+            <p>Deadline: This Thursday - 9:00 am</p><p>Urgency: ★★</p>
+            <div class="task-actions">
+                <button class="more" onclick="alert('Power BI Submission details')">More Info</button>
+                <button class="done" onclick="markCompleted(this)">Completed</button>
+            </div>
+            <div class="task-chevron">▲</div>
+        </div>
+    </main>
+
+<nav class="bottom-nav">
+    <a class="nav-link " href="timer.html"><span class="nav-icon">◷</span>Timer</a>
+    <a class="nav-link active" href="checklist.html"><span class="nav-icon">☷</span>Checklist</a>
+    <a class="nav-link " href="home.html"><span class="nav-icon">⌂</span>Home</a>
+    <a class="nav-link " href="schedule.html"><span class="nav-icon">▦</span>Schedule</a>
+    <a class="nav-link " href="profile.html"><span class="nav-icon">♙</span>Profile</a>
+</nav>
+
+<div class="modal-shade" id="notificationModal" onclick="if(event.target===this) closeModal('notificationModal')">
+    <div class="modal">
+        <button class="close-modal" onclick="closeModal('notificationModal')">×</button>
+        <h2>♧ Notifications</h2>
+        <div class="modal-inner">
+            <b>Assignment Reminder</b>
+            <p class="small">Your Database Project is due soon!</p>
+        </div>
+        <div class="modal-inner">
+            <b>University Announcement</b>
+            <p class="small">Check your upcoming classes and events.</p>
+        </div>
+    </div>
+</div>
+
+</div>
+<script src="app.js"></script>
+</body>
+</html>
