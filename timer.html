@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UniSync - Focus Mode</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="phone">
+    <div class="status-bar"><span>9:41</span><span class="status-icons">▮ ▴ ▰</span></div>
+    <main class="screen">
+        <div class="top-row">
+            <div class="logo">UniSync</div>
+            <button class="icon-button" onclick="openModal('notificationModal')">♧</button>
+        </div>
+        <h1 style="text-align:center;font-size:19px;">Focus Mode</h1>
+        <p class="subtitle" style="text-align:center;">Stay focused and reach your goals.</p>
+
+        <div class="timer-mode">
+            <button class="active" onclick="chooseTimer(25,'focus',this)">Focus</button>
+            <button onclick="chooseTimer(5,'short',this)">Short Break</button>
+            <button onclick="chooseTimer(10,'long',this)">Long Break</button>
+        </div>
+
+        <div class="timer-circle">
+            <div>
+                <small>FOCUS SESSION</small>
+                <strong id="timeText">25:00</strong>
+                <small>Stay focused!</small>
+            </div>
+        </div>
+
+        <div style="text-align:center;">
+            <button class="primary timer-start" id="startTimer" onclick="startTimer()">▶ Start Focus</button>
+            <p style="margin-top:10px;"><button class="light" onclick="resetTimer()">Stop / Reset</button></p>
+        </div>
+
+        <p class="small muted" style="margin-top:23px;">FOCUS GOALS</p>
+        <div style="display:flex;gap:8px;margin:10px 0;">
+            <span class="pill">●</span><span class="pill">●</span><span class="pill">●</span><span class="pill">○</span>
+            <span class="small muted">3 of 4 focus sessions</span>
+        </div>
+
+        <p class="small muted" style="margin-top:20px;">TODAY'S PROGRESS</p>
+        <div class="timer-stats">
+            <div class="stat-box"><small>Tasks Completed</small><strong>6</strong></div>
+            <div class="stat-box"><small>Focus Time</small><strong>2h 30m</strong></div>
+            <div class="stat-box"><small>Focus Sessions</small><strong>5</strong></div>
+            <div class="stat-box"><small>Breaks Taken</small><strong>18</strong></div>
+        </div>
+    </main>
+
+<nav class="bottom-nav">
+    <a class="nav-link active" href="timer.html"><span class="nav-icon">◷</span>Timer</a>
+    <a class="nav-link " href="checklist.html"><span class="nav-icon">☷</span>Checklist</a>
+    <a class="nav-link " href="home.html"><span class="nav-icon">⌂</span>Home</a>
+    <a class="nav-link " href="schedule.html"><span class="nav-icon">▦</span>Schedule</a>
+    <a class="nav-link " href="profile.html"><span class="nav-icon">♙</span>Profile</a>
+</nav>
+
+<div class="modal-shade" id="notificationModal" onclick="if(event.target===this) closeModal('notificationModal')">
+    <div class="modal">
+        <button class="close-modal" onclick="closeModal('notificationModal')">×</button>
+        <h2>♧ Notifications</h2>
+        <div class="modal-inner">
+            <b>Assignment Reminder</b>
+            <p class="small">Your Database Project is due soon!</p>
+        </div>
+        <div class="modal-inner">
+            <b>University Announcement</b>
+            <p class="small">Check your upcoming classes and events.</p>
+        </div>
+    </div>
+</div>
+
+</div>
+<script src="app.js"></script>
+</body>
+</html>
