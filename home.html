@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UniSync - Home</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="phone">
+    <div class="status-bar"><span>9:41</span><span class="status-icons">▮ ▴ ▰</span></div>
+    <main class="screen">
+        <div class="top-row">
+            <div class="logo">UniSync</div>
+            <button class="icon-button" onclick="openModal('notificationModal')">♧</button>
+        </div>
+        <h2 style="font-size:18px;margin-bottom:3px;">Good morning, Student!</h2>
+        <p class="subtitle" style="font-size:13px;">Here's your academic overview for today.</p>
+
+        <section class="card lilac" style="margin-top:14px;">
+            <div class="card-title">▣ Today's Classes</div>
+            <div class="indent">
+                <b style="font-size:13px;">Business Informatics</b>
+                <p>9:00 AM - 11:00AM | Room 204</p>
+                <br>
+                <b style="font-size:13px;">Database Systems</b>
+                <p>12:00 PM - 2:00 PM | Room 105</p>
+            </div>
+        </section>
+
+        <section class="card soft">
+            <div class="card-title">▱ Upcoming Assignments</div>
+            <h3>Database Project</h3>
+            <p>Database Systems <span class="pill" style="float:right;">Pending</span></p>
+            <p style="margin-top:15px;">▣ Due: November 25, 2026</p>
+        </section>
+
+        <section class="card lilac">
+            <div class="card-title">◷ Upcoming Exam</div>
+            <h2 style="font-size:23px;margin:3px 0;">5 Days Left</h2>
+            <p>Database Systems</p>
+        </section>
+
+        <section class="card soft">
+            <div class="card-title">♧ Notifications</div>
+            <p style="font-size:14px;color:var(--dark-purple);">Assignment Reminder</p>
+            <p class="indent">Your Database Project is due soon!</p>
+        </section>
+
+        <section class="card lilac">
+            <div class="card-title">▥ Progress Summary</div>
+            <p>Completed Tasks <b style="float:right;">8/12</b></p>
+            <div class="progress-track"><div class="progress-fill"></div></div>
+            <p class="small">67% of your tasks completed</p>
+        </section>
+
+        <section class="card soft">
+            <div class="card-title">Today's Weather</div>
+            <p id="weatherText">Loading Cairo weather...</p>
+        </section>
+    </main>
+
+<nav class="bottom-nav">
+    <a class="nav-link " href="timer.html"><span class="nav-icon">◷</span>Timer</a>
+    <a class="nav-link " href="checklist.html"><span class="nav-icon">☷</span>Checklist</a>
+    <a class="nav-link active" href="home.html"><span class="nav-icon">⌂</span>Home</a>
+    <a class="nav-link " href="schedule.html"><span class="nav-icon">▦</span>Schedule</a>
+    <a class="nav-link " href="profile.html"><span class="nav-icon">♙</span>Profile</a>
+</nav>
+
+<div class="modal-shade" id="notificationModal" onclick="if(event.target===this) closeModal('notificationModal')">
+    <div class="modal">
+        <button class="close-modal" onclick="closeModal('notificationModal')">×</button>
+        <h2>♧ Notifications</h2>
+        <div class="modal-inner">
+            <b>Assignment Reminder</b>
+            <p class="small">Your Database Project is due soon!</p>
+        </div>
+        <div class="modal-inner">
+            <b>University Announcement</b>
+            <p class="small">Check your upcoming classes and events.</p>
+        </div>
+    </div>
+</div>
+
+</div>
+<script src="app.js"></script>
+<script>loadWeather();</script>
+</body>
+</html>
